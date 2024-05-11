@@ -1,6 +1,6 @@
 ## Deploy
 
-**Before you deploy iWiki, please contact us through email so that we can provide you OVINC API url for SSO, if you want to host OVINC API self, also, please email us for deploy documentation.**
+Before you deploy iWiki, please contact us through email so that we can provide you OVINC API url for SSO, if you want to host OVINC API self, also, please email us for deploy documentation.
 
 ### Deploy Web
 
